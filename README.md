@@ -15,12 +15,12 @@ A Machine Learning-based web application that detects whether a news article is 
 - NLP (TF-IDF Vectorizer)
 
 ## Project Structure
-Fake-News-Detection/ │── app.py      
-# Main application file │── model.pkl   
-# Trained ML model │── tfidf_text.pkl      
-# TF-IDF vectorizer for text │── tfidf_title.pkl    
-# TF-IDF vectorizer for title │── requirements.txt   
-# Dependencies
+ Fake-News-Detection - app.py      
+ Main application file - model.pkl   
+ Trained ML model- tfidf_text.pkl      
+ TF-IDF vectorizer for text - tfidf_title.pkl    
+ TF-IDF vectorizer for title - requirements.txt   
+ Dependencies
 
 ## ⚙️ Installation & Setup
 git clone https://github.com/girisubhadra15-oss/Fake-News-Detection.git
